@@ -193,6 +193,7 @@ nav {
 .book-card:last-child { margin-bottom: 0; }
 .book-cover-wrap { position: relative; }
 .book-cover-dark { background: none; }
+.book-cover-wrap.book-cover-blend img { border-radius: 0; box-shadow: none; mix-blend-mode: multiply; }
 .book-cover-wrap.book-cover-dark img { border-radius: 0; box-shadow: none; filter: drop-shadow(0 14px 18px rgba(0,0,0,.28)); }
 .book-cover-wrap img { width: 100%; border-radius: 3px; box-shadow: 0 12px 40px rgba(0,0,0,.2); }
 .book-badge {
@@ -507,7 +508,7 @@ footer {
 
     <!-- Modern Teacher's Handbook -->
     <div class="book-card reveal d3">
-      <div class="book-cover-wrap">
+      <div class="book-cover-wrap book-cover-blend">
         <img src="https://raw.githubusercontent.com/sawyersreachbook-stack/themodernteachershandbook/main/ModernTeacher.png"
              alt="The Modern Teacher's Handbook">
       </div>
